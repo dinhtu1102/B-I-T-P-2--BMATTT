@@ -1,0 +1,57 @@
+23:44:52 |   ==============================================
+23:44:52 |   🔐 BẮT ĐẦU QUÁ TRÌNH XÁC THỰC CHỮ KÝ TRÊN PDF 🔐
+23:44:52 |   ==============================================
+23:44:52 | • 📄 Tệp PDF kiểm tra: F:\baitapthaycop\pdf\signed.pdf
+23:44:52 | • 🔏 Chứng thư tin cậy: F:\baitapthaycop\keys\signer_cert.pem
+23:44:52 | •  
+23:44:52 | • ✅ Nạp chứng thư tin cậy thành công.
+23:44:52 | • 🖋 Phát hiện chữ ký trong trường: DigitalSignField
+23:44:52 | • 📦 Dung lượng dữ liệu chữ ký: 2538 byte
+23:44:52 | • 🧭 ByteRange: [0, 385059, 390137, 1008]
+23:44:52 | • 🔍 Hash SHA256 vùng ký: 8c0165819d5b8e0761fe1c7bddf0dfe1a9045ff4929ba6d9a38a913c1bbe15e9
+23:44:52 | •  
+23:44:52 |   ==============================================
+23:44:52 | 📋 🧩 KẾT QUẢ XÁC THỰC CHỮ KÝ:
+23:44:52 |   ----------------------------------------------
+23:44:52 | • Signer info
+-----------
+Certificate subject: "Common Name: Nguyen Dinh Tu, Organization: K58KTP, Locality: Bac Giang, State/Province: Bac Giang, Country: VN"
+Certificate SHA1 fingerprint: 3faee75ba176e66c19ce4d0e06c679dc4f366dee
+Certificate SHA256 fingerprint: e4d23ffff577266b3030fc557e128c89ba700e7d39db1371bb89351f8612cb58
+Trust anchor: "Common Name: Nguyen Dinh Tu, Organization: K58KTP, Locality: Bac Giang, State/Province: Bac Giang, Country: VN"
+The signer's certificate is trusted.
+
+
+Integrity
+---------
+The signature is cryptographically sound.
+
+The digest algorithm used was 'sha256'.
+The signature mechanism used was 'sha256_rsa'.
+
+
+Signing time
+------------
+Signing time as reported by signer: 2025-10-29T14:42:40+00:00
+
+
+Modifications
+-------------
+The signature covers the entire file.
+
+
+Bottom line
+-----------
+The signature is judged VALID.
+
+
+23:44:52 | •  
+23:44:52 |   👤 THÔNG TIN NGƯỜI KÝ:
+23:44:52 | •  - Chủ thể: Common Name: Nguyen Dinh Tu, Organization: K58KTP, Locality: Bac Giang, State/Province: Bac Giang, Country: VN
+23:44:52 | • ❌ Lỗi trong quá trình xác thực: 'str' object has no attribute 'hex'
+23:44:52 | •  
+23:44:52 |   ==============================================
+23:44:52 | • 📘 Quá trình xác thực hoàn tất.
+23:44:52 | • 👨‍💻 Người thực hiện: Nguyễn Đình Tú – K58 – Đại học ktcn Thái Nguyên
+23:44:52 | • 📁 File log lưu tại: F:\baitapthaycop\pdf\verify_result_tu.txt
+23:44:52 |   ==============================================

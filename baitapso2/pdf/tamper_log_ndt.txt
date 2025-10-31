@@ -1,0 +1,22 @@
+[23:44:56] ==============================================
+[23:44:56] 🔧 HỆ THỐNG TẠO FILE PDF BỊ CHỈNH SỬA (TAMPER TEST)
+[23:44:56] 👨‍💻 Tác giả: Nguyễn Đình Tú – K58 – Đại học Thái Nguyên
+[23:44:56] ==============================================
+[23:44:56] ✅ Đã tìm thấy file PDF nguồn: F:\baitapthaycop\pdf\signed.pdf
+[23:44:56] ✅ Đã đăng ký font Unicode: ArialUnicode
+[23:44:56] 📄 Kích thước trang: 612 x 792 điểm ảnh
+[23:44:56] 🧩 Đang tạo lớp overlay tạm thời...
+[23:44:56] ✅ Đã tạo lớp overlay tạm: F:\baitapthaycop\pdf\overlay_ndt.pdf
+[23:44:56] 🔧 Bắt đầu chèn overlay vào file PDF gốc...
+[23:44:57]   → Đã chèn overlay vào trang 1
+[23:44:57]   → Đã chèn overlay vào trang 2
+[23:44:57]   → Đã chèn overlay vào trang 3
+[23:44:57]   → Đã chèn overlay vào trang 4
+[23:44:57]   → Đã chèn overlay vào trang 5
+[23:44:57] 💾 Đã lưu file PDF bị chỉnh sửa: F:\baitapthaycop\pdf\tampered_ndt.pdf
+[23:44:57] ⚠️ Không thể xóa file overlay: [WinError 32] The process cannot access the file because it is being used by another process: 'F:\\baitapthaycop\\pdf\\overlay_ndt.pdf'
+[23:44:57] ==============================================
+[23:44:57] ✅ QUÁ TRÌNH CHỈNH SỬA HOÀN TẤT.
+[23:44:57] 📘 Kết quả đã ghi tại: F:\baitapthaycop\pdf\tamper_log_ndt.txt
+[23:44:57] 👨‍💻 Nguyễn Đình Tú – K58 – Đại học ktcn Thái Nguyên
+[23:44:57] ==============================================
